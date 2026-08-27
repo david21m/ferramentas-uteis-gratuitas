@@ -254,6 +254,7 @@ Kraken | Otimize suas imagens e acelere seu site.
 ImageOptimizer | Redimensione e diminua o tamanho dos seus arquivos de imagem.
 ImageOptim | Faz as imagens ocuparem menos espaço em disco, tornando-as mais rápidas de carregar.
 Smush.it | Plugin do Wordpress para otimização de imagens.
+BulkImgConvert | Comprima, redimensione, corte e converta imagens em lote (JPG, PNG, WEBP, AVIF, GIF, SVG, PDF), 100% no navegador, sem upload. | https://bulkimgconvert.com/pt-br/BulkImgConvert.dc.html
 
 >EDITORES DE IMAGENS GRATUITOS
 
